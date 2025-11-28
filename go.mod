@@ -1,4 +1,4 @@
 module github.com/openmanet/go-alfred
 
-go 1.21
+go 1.25
 
